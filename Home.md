@@ -18,7 +18,7 @@ That's all you need for now.<br>
 
 ### Bring your build machines pacman-mirrorlist *(optional)*
 
-If you've optemized/added changes to your `/etc/pacman.d/mirrorlist`,
+If you've made changes to your `/etc/pacman.d/mirrorlist` or `/etc/pacman.conf`,<br>
 Comment out these two lines in `build.sh`:
 
     curl -o ${work_dir}/
