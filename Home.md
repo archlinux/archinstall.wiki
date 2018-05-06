@@ -12,8 +12,11 @@ Make the following change to `build.sh` (from releng):
         run_once make_packages
     done
 
+And now copy this repository's `make_offline` script and place it in your [archiso](#)'s build folder.<br>
+It should live right next to the default releng script `build.sh`.
+
 That's all you need for now.<br>
-What you've done is using your build machines mirrorlist (you've probably changed it to fit your needs and location), and you've removed a unessesairy step of excessive downloading.
+What you've done is using your build machines mirror list (you've probably changed it to fit your needs and location), and you've removed a unnecessary step of excessive downloading.
 
 ### Bring your build machines pacman-mirrorlist
 
