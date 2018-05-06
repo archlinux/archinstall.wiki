@@ -16,7 +16,7 @@ And now copy (this repository's) [make_offline](https://github.com/Torxed/archin
 
 That's all you need for now.<br>
 
-### Bring your build machines pacman-mirrorlist **(optional)**
+### Bring your build machines pacman-mirrorlist *(optional)*
 
 If you've optemized/added changes to your `/etc/pacman.d/mirrorlist`,
 Comment out these two lines in `build.sh`:
