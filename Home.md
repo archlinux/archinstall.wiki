@@ -9,3 +9,7 @@ More options for the built ISO:
 ### [Custom web-server for deployment profiles](https://github.com/Torxed/archinstall/wiki/Custom-web-server-for-deployment-profiles)
 
 # [Rerunning the installation](https://github.com/Torxed/archinstall/wiki/Rerunning-the-installation)
+
+# Contact
+You'll most likely reach me via the [Issues](https://github.com/Torxed/archinstall/issues) tab the fastest.<br>
+If all else fails, head over to IRC and see if you can't catch me online at `#archinstall@FreeNode`
