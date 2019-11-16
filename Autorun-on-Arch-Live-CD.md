@@ -10,7 +10,7 @@ git clone https://github.com/Torxed/archinstall.git
 chmod +x ~/archinstall/archinstall.py
 EOF
 # mkdir ./airootfs/etc/skel
-# echo '[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && sh -c "~/archinstall/archinstall.py --default"' >> ./airootfs/etc/skel/.zprofile
+# echo \'[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && sh -c "~/archinstall/archinstall.py --default"' >> ./airootfs/etc/skel/.zprofile
 ```
 
 > Note: `~/archlive` might be different on your system, see [ArchISO#Setup](https://wiki.archlinux.org/index.php/archiso#Setup) for more info.
