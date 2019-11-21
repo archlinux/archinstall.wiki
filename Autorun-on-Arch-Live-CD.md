@@ -26,3 +26,5 @@ Whenever this live-cd boots, from here on now - it'll run `archinstall.py` and a
 Or - if successfull - a MAC-address matches a profile at [/deployments](https://github.com/Torxed/archinstall/tree/master/deployments) for the machine to be installed.
 
 > **CAUTION**: If no parameters are given, **it will devour the first disk in your system** (Usually `/dev/sda`, `/dev/nvme0n1` etc).
+
+> Note: If you get random building errors, update your packages and reboot the computer as a first step of remediation.
