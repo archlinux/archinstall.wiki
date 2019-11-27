@@ -1,4 +1,4 @@
-# [Build a Arch Linux ISO to autorun archinstall](https://github.com/Torxed/archinstall/wiki/Autorun-on-Arch-Live-CD)
+# [Autorun on a Arch Live CD](https://github.com/Torxed/archinstall/wiki/Autorun-on-Arch-Live-CD)
 
 More options for the built ISO:
 
