@@ -1,16 +1,24 @@
 This guides you on how to create a ISO that auto-starts archinstall.<br>
-We'll need to reconfigure the [releng](https://wiki.archlinux.org/index.php/Archiso#Setup) profile after it's been copied, to include Python etc.<br>
+We'll base the ISO off the [releng](https://wiki.archlinux.org/index.php/Archiso#Setup) profile, to include Python etc.
+
 To do so, we need to add some packages to `packages.x86_64` and add some commands to `customize_airootfs.sh`.
 ```
 # cd ~/archlive
-# echo -e "git\npython\npython-psutil" >> packages.x86_64
+# cat <<EOF >> packages.x86_64
+git
+python
+python-psutil
+python-systemd
+python-pygeoip
+geoip-database
+EOF
 # cat <<EOF >> ./airootfs/root/customize_airootfs.sh
 cd /root
 git clone https://github.com/Torxed/archinstall.git
 chmod +x ~/archinstall/archinstall.py
 EOF
 # mkdir ./airootfs/etc/skel
-# echo '[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && sh -c "~/archinstall/archinstall.py"' >> ./airootfs/etc/skel/.zprofile
+# echo ''[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && sh -c "~/archinstall/archinstall.py"' >> ./airootfs/etc/skel/.zprofile
 ```
 
 > Note: `~/archlive` might be different on your system, see [ArchISO#Setup](https://wiki.archlinux.org/index.php/archiso#Setup) for more info.
