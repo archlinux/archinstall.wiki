@@ -1,7 +1,8 @@
 This guides you on how to create a ISO that auto-starts archinstall.<br>
 We'll base the ISO off the [releng](https://wiki.archlinux.org/index.php/Archiso#Setup) profile, to include Python etc.
 
-To do so, we need to add some packages to `packages.x86_64` and add some commands to `customize_airootfs.sh`.
+To do so, we need to add some packages to `packages.x86_64` and add some commands to `customize_airootfs.sh`.<br>
+*(some packages like `git` and `python-systemd` will be optional in the future)*
 ```
 # cd ~/archlive
 # cat <<EOF >> packages.x86_64
