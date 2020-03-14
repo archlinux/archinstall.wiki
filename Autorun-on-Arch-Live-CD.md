@@ -12,6 +12,7 @@ python-psutil
 python-systemd
 python-pygeoip
 geoip-database
+which
 EOF
 # cat <<EOF >> ./airootfs/root/customize_airootfs.sh
 cd /root
