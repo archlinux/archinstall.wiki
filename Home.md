@@ -10,7 +10,7 @@ But the gist is this:
 
     # mkdir -p ./archiso
     # cd ./archiso
-    # cp -r /usr/share/archiso/configsreleng/* ./
+    # cp -r /usr/share/archiso/configs/releng/* ./
 
 ### Step 2: Updated `pacman.conf` in build environment.
 
