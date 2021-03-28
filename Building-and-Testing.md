@@ -53,7 +53,7 @@ But in general, all you need to do (standing in the arciso folder), is to run:
 
 And that should produce your ISO.
 
-----
+# Build Script
 
 For a simple script that builds, boots and does all this automatically.
 The following convenience script is provided. Simply run `./test.sh`.
