@@ -55,7 +55,9 @@ And that should produce your ISO.
 
 # Build Script
 
-For a simple script that builds, boots and does all this automatically.
+ * Requires: `archiso`, `git` and `qemu`
+
+For a simple script that builds, boots and does all this automatically.<br>
 The following convenience script is provided. Simply run `./test.sh`.
 
 ```bash
