@@ -85,6 +85,7 @@ sudo qemu-system-x86_64 \
         -machine q35,accel=kvm \
         -device intel-iommu \
         -m 8192 \
+        -nic none \
         -drive if=pflash,format=raw,readonly,file=/usr/share/ovmf/x64/OVMF_CODE.fd  \
         -drive if=pflash,format=raw,readonly,file=/usr/share/ovmf/x64/OVMF_VARS.fd \
         -device virtio-scsi-pci,bus=pcie.0,id=scsi0 \
